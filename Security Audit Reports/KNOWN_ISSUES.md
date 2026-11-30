@@ -22,7 +22,7 @@ Findings in the published audits below count as known issues as well, whether or
 
 Scope is defined by the bounty rules (Appendix A and section 1.2), not by this file.
 
-Last updated: 2026-11-23
+Last updated: 2026-11-28
 
 ## Capital (Ethereum)
 
@@ -39,6 +39,7 @@ Last updated: 2026-11-23
 | MOR-KI-022 | DepositPool (all pools) | Raised reward weight kept after the claim lock ends, until the next stake, withdraw or claim |
 | MOR-KI-023 | DepositPool (all pools) | Stake or withdraw on a locked position restarts the claim lock |
 | MOR-KI-024 | DepositPool (all pools) | claimFor callable by any address when a claim receiver is set |
+| MOR-KI-030 | DepositPool (all pools) | Claim sender whitelisted by the staker chooses the claim receiver |
 
 ## Compute (Base, LumerinDiamond)
 
