@@ -2,6 +2,8 @@
 
 Reports that match an entry below are closed with a reference to its ID and are not eligible for a reward. Entries are not removed. Some entries are already fixed, others are scheduled for a fix according to priority, and others are by design. If an entry has been fixed and your PoC reproduces it against the current deployment, it is a regression and is treated as a new report.
 
+An entry covers the root cause and every variation of it. A different entry point, parameter, amount or impact estimate built on the same root cause is the same issue.
+
 This list is not exhaustive. Some known issues are still under review or under fix and are not listed. A report that matches no entry here is not automatically new.
 
 Findings in the published audits below count as known issues as well, whether or not an entry is listed here:
@@ -20,7 +22,7 @@ Findings in the published audits below count as known issues as well, whether or
 
 Scope is defined by the bounty rules (Appendix A and section 1.2), not by this file.
 
-Last updated: 2026-11-17
+Last updated: 2026-11-28
 
 ## Capital (Ethereum)
 
@@ -37,6 +39,7 @@ Last updated: 2026-11-17
 | MOR-KI-022 | DepositPool (all pools) | Raised reward weight kept after the claim lock ends, until the next stake, withdraw or claim |
 | MOR-KI-023 | DepositPool (all pools) | Stake or withdraw on a locked position restarts the claim lock |
 | MOR-KI-024 | DepositPool (all pools) | claimFor callable by any address when a claim receiver is set |
+| MOR-KI-030 | DepositPool (all pools) | Claim sender whitelisted by the staker chooses the claim receiver |
 
 ## Compute (Base, LumerinDiamond)
 
@@ -62,6 +65,7 @@ Last updated: 2026-11-17
 | MOR-KI-020 | BuildersV4 | Reward counters restarted at the V2 to V4 upgrade |
 | MOR-KI-027 | BuildersV4 | Subnet created with another address as admin |
 | MOR-KI-028 | BuildersV4 | No fee charged on claim |
+| MOR-KI-029 | BuildersV4 | Subnet name registered first by another address |
 
 ## Off-chain
 
