@@ -22,7 +22,7 @@ Findings in the published audits below count as known issues as well, whether or
 
 Scope is defined by the bounty rules (Appendix A and section 1.2), not by this file.
 
-Last updated: 2026-11-28
+Last updated: 2026-12-10
 
 ## Capital (Ethereum)
 
@@ -56,6 +56,7 @@ Last updated: 2026-11-28
 | MOR-KI-018 | SessionRouter | Same stake cycled through many sessions per UTC day |
 | MOR-KI-025 | SessionRouter | Provider signature expiry not enforced |
 | MOR-KI-026 | ModelRegistry | Model cannot be deregistered while another provider's bid on it is active |
+| MOR-KI-031 | SessionRouter | Session close reverts while the funding account cannot pay the provider |
 
 ## Builders (Base)
 
